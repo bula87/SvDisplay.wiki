@@ -13,7 +13,5 @@ It is my small project to add Gead display functionality to Suzuki SV650 K3+.<br
 - Standard Voltage DC 0-25V Sensor Module (optional)<br>
 
 ### Connection specification:<br>
-![Connection specification](http://i1374.photobucket.com/albums/ag438/bula87/Untitled%20Sketch_bb_zpspygligui.png)
-
-***
+![Connection specification](http://i1374.photobucket.com/albums/ag438/bula87/Untitled%20Sketch_bb_zpspygligui.png)<br>
 (illustrative photo - only connections are important)
