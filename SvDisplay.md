@@ -11,6 +11,6 @@ It is my small project to add Gead display functionality to Suzuki SV650 K3+.<br
 - Bluetooth module - HC-05 (optional)<br>
 - DHT11/DHT22(not tested yet) module (optional)<br>
 - Standard Voltage DC 0-25V Sensor Module (optional)<br>
-<br>
+
 ### Connection specification:<br>
 ![Connection specification](http://i1374.photobucket.com/albums/ag438/bula87/Untitled%20Sketch_bb_zpspygligui.png)
