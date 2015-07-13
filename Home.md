@@ -6,8 +6,8 @@ All functionality:
 - Temerature and Humidity measurement and display by additional module (optional)
 - Battery voltage measurement by additional module (optional)
 
-Hardware specification:
-Main MPU - Arduino Nano v3
+Hardware specification:<br>
+Main MPU - Arduino Nano v3<br>
 Display - 128X64 OLED I2C 0.96"
 Bluetooth module - HC-05 (optional)
 DHT11/DHT22(not tested yet) module (optional)
