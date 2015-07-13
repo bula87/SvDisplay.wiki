@@ -1,23 +1,23 @@
-Application layout:<br>
+### Application layout:<br>
 ![](http://i1374.photobucket.com/albums/ag438/bula87/img1_zpsqk3ccb4v.jpg)![](http://i1374.photobucket.com/albums/ag438/bula87/img2_zpsr0dzjeau.jpg)<br>
-<br>
-Functionalities:<br>
+
+### Functionalities:<br>
 - Collecting logs from MPU (~2 per second)<br>
 - Reading, modifying, programming gear ranges<br>
 - Auto learning initialize<br>
-<br>
-Layout description:<br>
-Screen 1:<br>
+
+### Layout description:<br>
+- Screen 1:<br>
 Connect/Disconnect - Connect/Disconnect with Bluetooth module<br>
 Settings - Go to settings screen<br>
 Save - Save the logs file on phone (Additionally on the background logs are saved after every 20 seconds to make backup)<br>
 Log: ON/OFF - Turn on/off gear logging (OFF by defoult)<br>
-LOGI:<br>
+LOGs:<br>
 RV - Read Voltage - Currently read voltage<br>
 LG - Last Gear - Last read gear<br>
 CG - Current Gear - Currently read gear<br>
 <br>
-Screen 2:<br>
+-Screen 2:<br>
 Back - Back to Main Screen<br>
 Start - Auto learning initialize<br>
 Load - Load current gear ranges<br>
