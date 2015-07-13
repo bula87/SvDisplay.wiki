@@ -5,7 +5,7 @@ It is my small project to add Gead display functionality to Suzuki SV650 K3+.<br
 - Bluetooth logging and configuration by dedicated Android application (optional)<br>
 - Temerature and Humidity measurement and display by additional module (optional)<br>
 - Battery voltage measurement by additional module (optional)<br>
-<br>
+
 ## Hardware specification:<br>
 - Main MPU - Arduino Nano v3<br>
 - Display - 128X64 OLED I2C 0.96"<br>
