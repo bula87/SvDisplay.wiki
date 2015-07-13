@@ -14,4 +14,6 @@ It is my small project to add Gead display functionality to Suzuki SV650 K3+.<br
 
 ### Connection specification:<br>
 ![Connection specification](http://i1374.photobucket.com/albums/ag438/bula87/Untitled%20Sketch_bb_zpspygligui.png)
-`center`(illustrative photo - only connections are important)
+
+***
+(illustrative photo - only connections are important)
