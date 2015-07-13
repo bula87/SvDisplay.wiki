@@ -1,4 +1,3 @@
-# SvDisplay
 It is my small project to add Gead display functionality to Suzuki SV650 K3+.<br>
 ### All functionality:<br>
 - Gear display (voltage from pink cable)<br>
