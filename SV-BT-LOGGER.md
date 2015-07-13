@@ -16,7 +16,7 @@ LOGs:<br>
 RV - Read Voltage - Currently read voltage<br>
 LG - Last Gear - Last read gear<br>
 CG - Current Gear - Currently read gear<br>
-<br>
+
 -Screen 2:<br>
 Back - Back to Main Screen<br>
 Start - Auto learning initialize<br>
